@@ -24,4 +24,4 @@ Need the complete `alcyone_rebuttal.cls` class with automatic `E-C#` / `R#-C#` i
 - **Alcyone LaTeX Peer-Review Rebuttal Template**: https://alcyonecraft.gumroad.com/l/latex-rebuttal-template?utm_source=github&utm_medium=readme&utm_campaign=a6_starter
 - **Alcyone Complete Researcher Suite (5-in-1 Bundle)**: https://alcyonecraft.gumroad.com/l/complete-researcher-suite?utm_source=github&utm_medium=readme&utm_campaign=a6_bundle
 - **All Alcyone Research Suites**: https://alcyonecraft.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=a6_storefront
-- Use code **`LAUNCH20`** at checkout for an extra **20% off**.
+- Use code **`GITHUB20`** at checkout for an extra **20% off** (`LAUNCH20` also active).
