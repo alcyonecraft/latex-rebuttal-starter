@@ -22,6 +22,7 @@ pdflatex rebuttal_starter.tex
 Need the complete `alcyone_rebuttal.cls` class with automatic `E-C#` / `R#-C#` item counters, editor summary revision table, one-line brick-red diff color toggle (`\revdiff{}`), and the `latexdiff` clean-compile workflow guide?
 
 - **Alcyone LaTeX Peer-Review Rebuttal Template**: https://alcyonecraft.gumroad.com/l/latex-rebuttal-template?utm_source=github&utm_medium=readme&utm_campaign=a6_starter
-- **Alcyone Complete Researcher Suite (5-in-1 Bundle)**: https://alcyonecraft.gumroad.com/l/complete-researcher-suite?utm_source=github&utm_medium=readme&utm_campaign=a6_bundle
+- **Alcyone Complete Researcher Suite (7-in-1 Bundle · $69)**: https://alcyonecraft.gumroad.com/l/complete-researcher-suite?utm_source=github&utm_medium=readme&utm_campaign=a6_bundle
 - **All Alcyone Research Suites**: https://alcyonecraft.gumroad.com/?utm_source=github&utm_medium=readme&utm_campaign=a6_storefront
+- **Free Browser Utilities (De-AI Linter & 7 pt Font Calibrator)**: https://alcyonecraft.github.io/tools.html?utm_source=github&utm_medium=readme&utm_campaign=a6_tools
 - Use code **`GITHUB20`** at checkout for an extra **20% off** (`LAUNCH20` also active).
