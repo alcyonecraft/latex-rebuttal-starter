@@ -1,0 +1,19 @@
+{
+  "title": "Alcyone LaTeX Peer-Review Rebuttal Starter: Zero-Blue Point-by-Point Response Template",
+  "upload_type": "software",
+  "license": "MIT",
+  "description": "Restraint-first, zero-blue LaTeX point-by-point peer-review response letter starter featuring neutral-gray reviewer quote boxes and Overleaf/TeX Live compatibility. More tools: https://alcyonecraft.pages.dev/",
+  "keywords": [
+    "latex",
+    "peer-review",
+    "rebuttal",
+    "academic-publishing",
+    "overleaf"
+  ],
+  "creators": [
+    {
+      "name": "Alcyone",
+      "affiliation": "Alcyone Research Craft"
+    }
+  ]
+}
