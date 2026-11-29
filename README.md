@@ -1,5 +1,7 @@
 # Alcyone LaTeX Rebuttal Starter (Free MIT Edition)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24644471.svg)](https://doi.org/10.5281/zenodo.24644471)
+
 Minimal zero-blue LaTeX point-by-point peer-review response letter starter built for clean journal and top-conference major revisions.
 
 ![LaTeX Rebuttal Preview](assets/A6_preview_pages.png)
